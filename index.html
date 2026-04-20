@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlipShop | Modern E-commerce</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand-bar">
+        <div>
+          <div class="brand-logo">FlipShop</div>
+          <nav class="site-nav">
+            <a href="#aboutSection">About</a>
+            <a href="#supportSection">Customer Care</a>
+          </nav>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="Search for products, brands and more" />
+          <button id="searchBtn">Search</button>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-secondary" id="authBtn">Login / Signup</button>
+        <div class="user-pill hidden" id="userBadge">
+          <span>Hi, <strong id="userNameText"></strong></span>
+          <button class="small-btn" id="logoutBtn">Logout</button>
+        </div>
+        <button class="cart-trigger" id="cartToggle">
+          <span class="cart-icon">🛒</span>
+          <span id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-copy">
+          <div class="eyebrow">Daily Deals</div>
+          <h1>Shop the latest trending products</h1>
+          <p>Discover top categories, daily offers, and fast delivery all in one place.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary">Explore Deals</button>
+            <button class="btn btn-outline">View Categories</button>
+          </div>
+        </div>
+        <div class="hero-image"></div>
+      </section>
+
+      <section class="category-section">
+        <div class="section-heading">
+          <h2>Shop by Category</h2>
+          <p>Browse top categories curated for you.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </section>
+
+      <section class="products-section">
+        <div class="products-header">
+          <div>
+            <h2>Best Selling Products</h2>
+            <p>Choose from electronics, fashion, home and beauty essentials.</p>
+          </div>
+          <div class="filter-row">
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+            </select>
+            <button class="btn btn-outline" id="resetFilter">Reset</button>
+          </div>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section id="aboutSection" class="about-section">
+        <div class="section-heading">
+          <h2>About Us</h2>
+          <p>This Flipkart Clone is a modern e-commerce web application built using HTML, CSS, and JavaScript. It demonstrates product listing, cart management, authentication, and payment simulation features.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <span class="about-icon">🎯</span>
+            <h3>Mission</h3>
+            <p>To provide a seamless and user-friendly online shopping experience.</p>
+          </div>
+          <div class="about-card">
+            <span class="about-icon">🌐</span>
+            <h3>Vision</h3>
+            <p>To build scalable and responsive web applications.</p>
+          </div>
+          <div class="about-card">
+            <span class="about-icon">💡</span>
+            <h3>Values</h3>
+            <p>Design, performance, and trust at the center of every shopping journey.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="supportSection" class="support-section">
+        <div class="section-heading">
+          <h2>Customer Care</h2>
+          <p>24/7 support for order issues, refunds, cancellations, and general help.</p>
+        </div>
+        <div class="support-grid">
+          <div class="support-card contact-card">
+            <h3>Quick Support</h3>
+            <p><strong>Helpline:</strong> +91 84210133124</p>
+            <p><strong>Email:</strong> <a href="mailto:flipcartcare@gmail.com">flipcartcare@gmail.com</a></p>
+            <p><strong>Availability:</strong> 24/7 Customer Support</p>
+          </div>
+          <div class="support-card faq-card">
+            <h3>FAQs</h3>
+            <div class="faq-item">
+              <h4>Order Issues</h4>
+              <p>Track your order status and request changes within 24 hours.</p>
+            </div>
+            <div class="faq-item">
+              <h4>Refunds</h4>
+              <p>Refunds are processed within 5-7 business days after approval.</p>
+            </div>
+            <div class="faq-item">
+              <h4>Cancellations</h4>
+              <p>Cancel orders before shipping for a full refund.</p>
+            </div>
+          </div>
+        </div>
+        <div class="support-form-section">
+          <h3>Contact Form</h3>
+          <form id="supportForm" class="support-form">
+            <div class="form-group">
+              <label for="supportName">Name</label>
+              <input id="supportName" type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="supportEmail">Email</label>
+              <input id="supportEmail" type="email" placeholder="Your email" required />
+            </div>
+            <div class="form-group">
+              <label for="supportMessage">Message</label>
+              <textarea id="supportMessage" rows="5" placeholder="How can we help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-section">
+          <h3>FlipShop</h3>
+          <p>Fast delivery, curated categories, secure checkout.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Explore</h4>
+          <a href="#aboutSection">About Us</a>
+          <a href="#supportSection">Customer Care</a>
+          <a href="#">Categories</a>
+        </div>
+        <div class="footer-section">
+          <h4>Support</h4>
+          <a href="mailto:flipcartcare@gmail.com">flipcartcare@gmail.com</a>
+          <a href="tel:+9184210133124">+91 84210133124</a>
+          <a href="#">Help Center</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div class="modal hidden" id="authModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="authTitle">Login to FlipShop</h2>
+        <button class="close-btn" id="authClose">✕</button>
+      </div>
+      <div class="auth-toggle">
+        <button class="toggle-btn active" id="showLogin">Login</button>
+        <button class="toggle-btn" id="showSignup">Signup</button>
+      </div>
+      <div class="auth-forms">
+        <form id="loginForm" class="auth-form">
+          <div class="form-group">
+            <label for="loginEmail">Email</label>
+            <input id="loginEmail" type="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input id="loginPassword" type="password" placeholder="Enter password" required minlength="6" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Login</button>
+        </form>
+        <form id="signupForm" class="auth-form hidden">
+          <div class="form-group">
+            <label for="signupName">Name</label>
+            <input id="signupName" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="signupEmail">Email</label>
+            <input id="signupEmail" type="email" placeholder="Enter your email" required />
+          </div>
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <input id="signupPassword" type="password" placeholder="Create password" required minlength="6" />
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Signup</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="checkoutModal">
+    <div class="modal-card checkout-card">
+      <div class="modal-header">
+        <h2>Checkout</h2>
+        <button class="close-btn" id="checkoutClose">✕</button>
+      </div>
+      <div class="checkout-body">
+        <form id="checkoutForm" class="checkout-form">
+          <h3>Shipping Details</h3>
+          <div class="form-group">
+            <label for="addressName">Full Name</label>
+            <input id="addressName" type="text" placeholder="Recipient name" required />
+          </div>
+          <div class="form-group">
+            <label for="addressLine">Address</label>
+            <input id="addressLine" type="text" placeholder="Street, apartment, etc." required />
+          </div>
+          <div class="form-row">
+            <div class="form-group half">
+              <label for="addressCity">City</label>
+              <input id="addressCity" type="text" placeholder="City" required />
+            </div>
+            <div class="form-group half">
+              <label for="addressZip">Zip Code</label>
+              <input id="addressZip" type="text" placeholder="Zip" required />
+            </div>
+          </div>
+          <h3>Payment Method</h3>
+          <div class="payment-options">
+            <label><input type="radio" name="payment" value="cod" checked /> Cash on Delivery</label>
+            <label><input type="radio" name="payment" value="card" /> Card Payment</label>
+          </div>
+          <div class="payment-card-fields hidden" id="cardFields">
+            <div class="form-group">
+              <label for="cardNumber">Card Number</label>
+              <input id="cardNumber" type="text" placeholder="1234 5678 9012 3456" maxlength="19" />
+            </div>
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="cardExpiry">Expiry</label>
+                <input id="cardExpiry" type="text" placeholder="MM/YY" maxlength="5" />
+              </div>
+              <div class="form-group half">
+                <label for="cardCvv">CVV</label>
+                <input id="cardCvv" type="password" placeholder="123" maxlength="4" />
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Place Order</button>
+        </form>
+        <div class="order-summary" id="checkoutSummary"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal hidden" id="orderConfirmation">
+    <div class="modal-card confirmation-card">
+      <div class="modal-header">
+        <h2>Order Confirmed</h2>
+        <button class="close-btn" id="confirmationClose">✕</button>
+      </div>
+      <div class="confirmation-body">
+        <p class="confirmation-note">Thank you for your purchase! Your order has been placed successfully.</p>
+        <div class="confirmation-summary" id="confirmationSummary"></div>
+        <button class="btn btn-primary btn-full" id="continueShopping">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="cartClose">✕</button>
+    </div>
+    <div class="cart-content" id="cartContent"></div>
+    <div class="cart-summary">
+      <div class="summary-line">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
